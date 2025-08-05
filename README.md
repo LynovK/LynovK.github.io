@@ -1,4 +1,3 @@
-# LynovK.github.io
 <h1 align="center">Hi 👋, I'm Nikolai</h1>
 <h3 align="center">A passionate ML developer from Russia</h3>
 
